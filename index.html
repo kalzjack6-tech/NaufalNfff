@@ -1,0 +1,2761 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portofolio profesional NaufalNfff - Developer & Engineer Perangkat Lunak">
+<title>NaufalNfff | Developer & Engineer Perangkat Lunak</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+/* Sophisticated Color System - Light Mode */
+--primary: #5e35b1;
+--primary-light: #7e57c2;
+--primary-dark: #4527a0;
+--secondary: #2962ff;
+--accent: #d81b60;
+--success: #00c853;
+--warning: #ffab00;
+--danger: #dd2c00;
+--dark: #121212;
+--dark-soft: #2a2a2a;
+--light: #fafbff;
+--gray: #616161;
+--light-gray: #f3f4f9;
+--border-radius: 24px;
+--border-radius-sm: 16px;
+--shadow: 0 12px 32px rgba(0, 0, 0, 0.07);
+--shadow-hover: 0 18px 45px rgba(0, 0, 0, 0.12);
+--shadow-card: 0 10px 30px rgba(0, 0, 0, 0.06);
+--shadow-deep: 0 25px 60px rgba(0, 0, 0, 0.12);
+--transition: all 0.45s cubic-bezier(0.165, 0.84, 0.44, 1);
+--transition-fast: all 0.25s ease;
+--glass-bg: rgba(255, 255, 255, 0.82);
+--glass-border: rgba(255, 255, 255, 0.35);
+--text-primary: #1a1a1a;
+--text-secondary: #424242;
+--text-muted: #757575;
+--bg-primary: #fcfdff;
+--bg-secondary: #ffffff;
+--border-color: #e6e8f0;
+--card-bg: #ffffff;
+--modal-bg: #ffffff;
+--footer-bg: #0f0f1a;
+--footer-text: rgba(255, 255, 255, 0.88);
+--scrollbar-thumb: rgba(94, 53, 177, 0.3);
+--scrollbar-track: rgba(94, 53, 177, 0.08);
+--gradient-primary: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+--gradient-secondary: linear-gradient(135deg, #5e35b1 0%, #1a237e 100%);
+}
+/* Dark Mode Variables */
+.dark-mode {
+--primary: #9575cd;
+--primary-light: #b39ddb;
+--primary-dark: #673ab7;
+--secondary: #7986cb;
+--accent: #f06292;
+--dark: #f8f9ff;
+--dark-soft: #e6e7ff;
+--light: #0e0e18;
+--gray: #a0a5b8;
+--light-gray: #1a1c29;
+--text-primary: #f0f2ff;
+--text-secondary: #c5c8e0;
+--text-muted: #a0a5c0;
+--bg-primary: #0b0c1a;
+--bg-secondary: #141628;
+--border-color: #252841;
+--card-bg: #1a1d30;
+--modal-bg: #181b2d;
+--footer-bg: #0a0b15;
+--footer-text: rgba(255, 255, 255, 0.92);
+--glass-bg: rgba(26, 29, 48, 0.88);
+--glass-border: rgba(149, 117, 205, 0.28);
+--scrollbar-thumb: rgba(149, 117, 205, 0.45);
+--scrollbar-track: rgba(149, 117, 205, 0.12);
+--gradient-primary: linear-gradient(135deg, #8e24aa 0%, #1e88e5 100%);
+--gradient-secondary: linear-gradient(135deg, #7e57c2 0%, #3949ab 100%);
+}
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+html {
+scroll-behavior: smooth;
+scroll-padding-top: 85px;
+}
+body {
+font-family: 'Inter', sans-serif;
+color: var(--text-primary);
+background: var(--bg-primary);
+background-image:
+radial-gradient(circle at 15% 25%, rgba(94, 53, 177, 0.04) 0%, transparent 35%),
+radial-gradient(circle at 85% 75%, rgba(41, 98, 255, 0.03) 0%, transparent 40%);
+line-height: 1.65;
+overflow-x: hidden;
+transition: background-color 0.5s ease, color 0.5s ease;
+position: relative;
+}
+body::before {
+content: '';
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background:
+radial-gradient(circle at 10% 20%, rgba(94, 53, 177, 0.06) 0%, transparent 25%),
+radial-gradient(circle at 90% 80%, rgba(41, 98, 255, 0.05) 0%, transparent 30%);
+z-index: -2;
+pointer-events: none;
+opacity: 0.7;
+}
+body.dark-mode::before {
+background:
+radial-gradient(circle at 10% 20%, rgba(94, 53, 177, 0.12) 0%, transparent 25%),
+radial-gradient(circle at 90% 80%, rgba(41, 98, 255, 0.1) 0%, transparent 30%);
+opacity: 0.9;
+}
+h1, h2, h3, h4, h5, h6 {
+font-family: 'Cormorant Garamond', serif;
+font-weight: 600;
+line-height: 1.2;
+margin-bottom: 1rem;
+color: var(--text-primary);
+}
+h1 {
+font-weight: 700;
+letter-spacing: -0.5px;
+}
+p {
+margin-bottom: 1.5rem;
+color: var(--text-secondary);
+font-weight: 300;
+}
+img {
+max-width: 100%;
+display: block;
+height: auto;
+}
+a {
+text-decoration: none;
+color: inherit;
+transition: var(--transition-fast);
+}
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+width: 8px;
+}
+::-webkit-scrollbar-track {
+background: var(--scrollbar-track);
+border-radius: 10px;
+}
+::-webkit-scrollbar-thumb {
+background: var(--scrollbar-thumb);
+border-radius: 10px;
+border: 2px solid transparent;
+background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+background: var(--primary);
+}
+/* Header & Navigation */
+header {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+z-index: 3000;
+padding: 1.6rem 0;
+transition: var(--transition);
+background: transparent;
+}
+header.scrolled {
+background: var(--glass-bg);
+backdrop-filter: blur(14px);
+-webkit-backdrop-filter: blur(14px);
+box-shadow: 0 8px 32px rgba(0, 0, 0, 0.06);
+padding: 0.9rem 0;
+border-bottom: 1px solid var(--glass-border);
+}
+.dark-mode header.scrolled {
+background: var(--glass-bg);
+border-bottom: 1px solid var(--glass-border);
+}
+nav {
+max-width: 1500px;
+margin: 0 auto;
+padding: 0 3rem;
+display: flex;
+justify-content: space-between;
+align-items: center;
+position: relative;
+}
+.logo {
+display: flex;
+align-items: center;
+font-family: 'Manrope', sans-serif;
+font-size: 2.2rem;
+font-weight: 800;
+color: var(--primary);
+text-decoration: none;
+letter-spacing: -0.8px;
+z-index: 10;
+position: relative;
+}
+.logo span {
+color: var(--text-primary);
+margin-left: 6px;
+position: relative;
+}
+.logo span::after {
+content: '';
+position: absolute;
+bottom: 8px;
+left: 0;
+width: 100%;
+height: 2px;
+background: var(--primary);
+transform: scaleX(0);
+transform-origin: right;
+transition: transform 0.4s ease;
+}
+.logo:hover span::after {
+transform: scaleX(1);
+transform-origin: left;
+}
+.logo-icon {
+margin-right: 8px;
+font-size: 2.4rem;
+background: var(--gradient-primary);
+-webkit-background-clip: text;
+background-clip: text;
+color: transparent;
+position: relative;
+top: -2px;
+}
+.nav-links {
+display: flex;
+list-style: none;
+z-index: 10;
+}
+.nav-links li {
+margin-left: 3.2rem;
+}
+.nav-links a {
+text-decoration: none;
+color: var(--text-primary);
+font-weight: 600;
+font-size: 1.12rem;
+position: relative;
+padding: 6px 0;
+transition: var(--transition-fast);
+display: inline-block;
+font-family: 'Manrope', sans-serif;
+letter-spacing: -0.3px;
+}
+.nav-links a:hover,
+.nav-links a.active {
+color: var(--primary);
+}
+.nav-links a::after {
+content: '';
+position: absolute;
+bottom: 0;
+left: 0;
+width: 0;
+height: 2.5px;
+background: var(--primary);
+border-radius: 2px;
+transition: var(--transition-fast);
+}
+.nav-links a:hover::after,
+.nav-links a.active::after {
+width: 100%;
+}
+.nav-actions {
+display: flex;
+align-items: center;
+gap: 1.5rem;
+z-index: 10;
+}
+.theme-toggle {
+background: none;
+border: none;
+width: 48px;
+height: 48px;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+color: var(--text-primary);
+font-size: 1.35rem;
+cursor: pointer;
+transition: var(--transition-fast);
+position: relative;
+z-index: 10;
+background: rgba(150, 150, 150, 0.08);
+}
+.theme-toggle:hover {
+background: rgba(150, 150, 150, 0.15);
+transform: rotate(25deg);
+}
+.dark-mode .theme-toggle:hover {
+background: rgba(100, 100, 150, 0.2);
+}
+.hamburger {
+display: none;
+background: none;
+border: none;
+font-size: 1.9rem;
+color: var(--text-primary);
+cursor: pointer;
+transition: var(--transition-fast);
+width: 52px;
+height: 52px;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+position: relative;
+z-index: 2000;
+background: rgba(150, 150, 150, 0.08);
+}
+.hamburger:hover {
+background: rgba(150, 150, 150, 0.15);
+color: var(--primary);
+}
+.dark-mode .hamburger:hover {
+background: rgba(100, 100, 150, 0.2);
+}
+/* Hero Section */
+.hero {
+min-height: 100vh;
+display: flex;
+align-items: center;
+padding: 0 3rem;
+max-width: 1600px;
+margin: 0 auto;
+position: relative;
+padding-top: 8rem;
+overflow: hidden;
+}
+.hero::before {
+content: '';
+position: absolute;
+width: 900px;
+height: 900px;
+border-radius: 50%;
+background: radial-gradient(circle, rgba(94, 53, 177, 0.09) 0%, transparent 75%);
+top: -350px;
+right: -250px;
+z-index: -1;
+}
+.hero::after {
+content: '';
+position: absolute;
+width: 700px;
+height: 700px;
+border-radius: 50%;
+background: radial-gradient(circle, rgba(41, 98, 255, 0.08) 0%, transparent 75%);
+bottom: -250px;
+left: -150px;
+z-index: -1;
+}
+.dark-mode .hero::before,
+.dark-mode .hero::after {
+background: radial-gradient(circle, rgba(94, 53, 177, 0.15) 0%, transparent 75%);
+}
+.hero-content {
+max-width: 650px;
+z-index: 2;
+position: relative;
+}
+.hero h1 {
+font-size: 6.2rem;
+margin-bottom: 1.8rem;
+background: var(--gradient-primary);
+-webkit-background-clip: text;
+background-clip: text;
+color: transparent;
+line-height: 1.02;
+letter-spacing: -2px;
+font-family: 'Cormorant Garamond', serif;
+font-weight: 700;
+position: relative;
+padding-left: 8px;
+}
+.hero h1::before {
+content: '';
+position: absolute;
+left: 0;
+top: 5%;
+height: 90%;
+width: 4px;
+background: var(--primary);
+border-radius: 2px;
+}
+.hero p {
+font-size: 1.55rem;
+color: var(--text-secondary);
+margin-bottom: 3.2rem;
+max-width: 650px;
+font-weight: 300;
+line-height: 1.65;
+position: relative;
+padding-left: 12px;
+border-left: 3px solid var(--primary-light);
+}
+.hero-buttons {
+display: flex;
+gap: 1.6rem;
+flex-wrap: wrap;
+}
+.btn {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+padding: 1.3rem 2.8rem;
+background: var(--gradient-primary);
+color: white;
+border-radius: 56px;
+text-decoration: none;
+font-weight: 700;
+font-size: 1.22rem;
+transition: var(--transition);
+border: none;
+box-shadow: var(--shadow);
+position: relative;
+overflow: hidden;
+z-index: 1;
+font-family: 'Manrope', sans-serif;
+letter-spacing: -0.5px;
+min-width: 220px;
+}
+.btn::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: var(--gradient-secondary);
+z-index: -1;
+transition: opacity 0.4s ease;
+opacity: 0;
+}
+.btn:hover::before {
+opacity: 1;
+}
+.btn:hover {
+transform: translateY(-5px);
+box-shadow: var(--shadow-hover);
+color: white;
+}
+.btn-outline {
+background: transparent;
+color: var(--primary);
+border: 2.5px solid var(--primary-light);
+box-shadow: 0 5px 20px rgba(94, 53, 177, 0.15);
+}
+.btn-outline:hover {
+background: var(--gradient-primary);
+color: white;
+border-color: transparent;
+box-shadow: var(--shadow-hover);
+}
+.btn i {
+margin-left: 10px;
+font-size: 1.1rem;
+transition: transform 0.3s ease;
+}
+.btn:hover i {
+transform: translateX(4px);
+}
+.hero-image {
+position: absolute;
+right: -3%;
+top: 50%;
+transform: translateY(-50%);
+width: 46%;
+max-width: 820px;
+z-index: 1;
+border-radius: var(--border-radius);
+overflow: hidden;
+box-shadow: var(--shadow-deep);
+animation: float 9s ease-in-out infinite;
+border: 20px solid rgba(255, 255, 255, 0.92);
+position: relative;
+isolation: isolate;
+}
+.dark-mode .hero-image {
+border-color: rgba(30, 30, 50, 0.85);
+}
+.hero-image::before {
+content: '';
+position: absolute;
+inset: 0;
+background: linear-gradient(45deg, rgba(94, 53, 177, 0.15), transparent);
+z-index: 1;
+pointer-events: none;
+}
+.hero-image img {
+width: 100%;
+height: auto;
+display: block;
+transition: var(--transition);
+object-fit: cover;
+aspect-ratio: 3/4;
+position: relative;
+z-index: 2;
+}
+.hero-image:hover img {
+transform: scale(1.04);
+}
+@keyframes float {
+0%, 100% { transform: translateY(-50%) translateX(0); }
+50% { transform: translateY(-53%) translateX(25px); }
+}
+/* Section Styling */
+section {
+padding: 8rem 3rem;
+max-width: 1500px;
+margin: 0 auto;
+position: relative;
+}
+.section-title {
+text-align: center;
+margin-bottom: 6rem;
+position: relative;
+max-width: 850px;
+margin-left: auto;
+margin-right: auto;
+}
+.section-title h2 {
+font-size: 4.3rem;
+display: inline-block;
+position: relative;
+padding-bottom: 24px;
+font-family: 'Cormorant Garamond', serif;
+font-weight: 700;
+letter-spacing: -1.2px;
+background: linear-gradient(to right, var(--text-primary), var(--primary-dark));
+-webkit-background-clip: text;
+background-clip: text;
+color: transparent;
+}
+.section-title h2::after {
+content: '';
+position: absolute;
+bottom: 0;
+left: 50%;
+transform: translateX(-50%);
+width: 110px;
+height: 5px;
+background: var(--gradient-primary);
+border-radius: 3px;
+box-shadow: 0 3px 15px rgba(94, 53, 177, 0.35);
+}
+.section-subtitle {
+color: var(--text-muted);
+font-size: 1.5rem;
+max-width: 780px;
+margin: 2rem auto 0;
+font-weight: 300;
+line-height: 1.7;
+font-style: italic;
+position: relative;
+padding: 0 20px;
+}
+.section-subtitle::before,
+.section-subtitle::after {
+content: '"';
+font-size: 2.8rem;
+color: var(--primary-light);
+position: absolute;
+opacity: 0.3;
+font-family: 'Cormorant Garamond', serif;
+}
+.section-subtitle::before {
+top: -25px;
+left: 0;
+}
+.section-subtitle::after {
+bottom: -40px;
+right: 0;
+}
+/* About Section */
+#about {
+background: var(--bg-secondary);
+border-radius: 32px;
+margin: 5rem 2rem;
+box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.08);
+position: relative;
+overflow: hidden;
+border: 1px solid var(--border-color);
+}
+.dark-mode #about {
+background: var(--bg-secondary);
+box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.25);
+border-color: var(--border-color);
+}
+#about::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 6px;
+background: var(--gradient-primary);
+z-index: 1;
+}
+.about-container {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 6rem;
+align-items: center;
+padding: 6rem;
+}
+.about-text h3 {
+font-size: 3.8rem;
+margin-bottom: 2.2rem;
+color: var(--text-primary);
+position: relative;
+display: inline-block;
+font-family: 'Cormorant Garamond', serif;
+letter-spacing: -1px;
+line-height: 1.15;
+}
+.about-text h3::after {
+content: '';
+position: absolute;
+bottom: -12px;
+left: 0;
+width: 75%;
+height: 4px;
+background: var(--gradient-primary);
+border-radius: 2px;
+}
+.about-text p {
+margin: 1.8rem 0;
+color: var(--text-secondary);
+font-size: 1.22rem;
+font-weight: 300;
+line-height: 1.8;
+max-width: 650px;
+}
+.info-grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 2.5rem;
+margin-top: 4rem;
+}
+.info-card {
+background: var(--card-bg);
+border-radius: var(--border-radius);
+padding: 2.8rem;
+box-shadow: var(--shadow-card);
+transition: var(--transition);
+position: relative;
+overflow: hidden;
+height: 100%;
+border: 1px solid var(--border-color);
+}
+.info-card::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: linear-gradient(145deg, rgba(94, 53, 177, 0.03), rgba(41, 98, 255, 0.03));
+z-index: -1;
+opacity: 0;
+transition: var(--transition-fast);
+}
+.info-card:hover {
+transform: translateY(-10px);
+box-shadow: var(--shadow-hover);
+border-color: rgba(94, 53, 177, 0.3);
+}
+.info-card:hover::before {
+opacity: 1;
+}
+.info-card i {
+font-size: 2.5rem;
+background: var(--gradient-primary);
+-webkit-background-clip: text;
+background-clip: text;
+color: transparent;
+margin-bottom: 22px;
+display: inline-block;
+position: relative;
+top: 4px;
+}
+.info-card h4 {
+font-size: 1.75rem;
+margin-bottom: 16px;
+color: var(--text-primary);
+font-weight: 700;
+font-family: 'Manrope', sans-serif;
+letter-spacing: -0.5px;
+}
+.info-card p, .info-card a {
+margin: 0;
+color: var(--text-muted);
+font-size: 1.15rem;
+font-weight: 300;
+line-height: 1.8;
+text-decoration: none;
+transition: var(--transition-fast);
+}
+.info-card a:hover {
+color: var(--primary);
+padding-left: 8px;
+}
+.profile-img-container {
+position: relative;
+border-radius: var(--border-radius);
+overflow: hidden;
+box-shadow: var(--shadow-deep);
+height: 620px;
+display: flex;
+align-items: center;
+justify-content: center;
+border: 24px solid rgba(255, 255, 255, 0.94);
+animation: pulse 10s infinite;
+position: relative;
+isolation: isolate;
+}
+.dark-mode .profile-img-container {
+border-color: rgba(35, 35, 60, 0.9);
+}
+.profile-img-container::before {
+content: '';
+position: absolute;
+inset: 0;
+background: var(--gradient-secondary);
+opacity: 0.15;
+z-index: 1;
+}
+.profile-img-container::after {
+content: '';
+position: absolute;
+inset: 6px;
+background: var(--card-bg);
+border-radius: calc(var(--border-radius) - 16px);
+z-index: 2;
+}
+.profile-img-container img {
+width: 96%;
+height: 96%;
+object-fit: cover;
+border-radius: calc(var(--border-radius) - 18px);
+border: 8px solid rgba(255, 255, 255, 0.95);
+box-shadow: var(--shadow);
+z-index: 3;
+transition: var(--transition);
+aspect-ratio: 3/4;
+position: relative;
+}
+.profile-img-container:hover img {
+transform: scale(1.05);
+}
+@keyframes pulse {
+0% { box-shadow: 0 0 0 0 rgba(94, 53, 177, 0.25); }
+70% { box-shadow: 0 0 0 18px rgba(94, 53, 177, 0); }
+100% { box-shadow: 0 0 0 0 rgba(94, 53, 177, 0); }
+}
+/* Education Section */
+#education {
+background: linear-gradient(to bottom, var(--bg-primary) 0%, var(--light-gray) 100%);
+position: relative;
+overflow: hidden;
+}
+.dark-mode #education {
+background: linear-gradient(to bottom, var(--bg-primary) 0%, var(--light-gray) 100%);
+}
+#education::before {
+content: '';
+position: absolute;
+top: -100px;
+right: -100px;
+width: 500px;
+height: 500px;
+border-radius: 50%;
+background: radial-gradient(circle, rgba(94, 53, 177, 0.08) 0%, transparent 70%);
+z-index: 0;
+}
+#education::after {
+content: '';
+position: absolute;
+bottom: -150px;
+left: -50px;
+width: 400px;
+height: 400px;
+border-radius: 50%;
+background: radial-gradient(circle, rgba(41, 98, 255, 0.07) 0%, transparent 70%);
+z-index: 0;
+}
+.education-container {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+gap: 4rem;
+margin-top: 4rem;
+position: relative;
+z-index: 2;
+}
+.school-card {
+background: var(--card-bg);
+border-radius: var(--border-radius);
+overflow: hidden;
+box-shadow: var(--shadow-card);
+transition: var(--transition);
+position: relative;
+height: 460px;
+display: flex;
+flex-direction: column;
+border: 1px solid var(--border-color);
+position: relative;
+z-index: 2;
+}
+.school-card::before {
+content: '';
+position: absolute;
+inset: 0;
+background: linear-gradient(145deg, rgba(94, 53, 177, 0.02), rgba(41, 98, 255, 0.02));
+z-index: -1;
+opacity: 0;
+transition: opacity 0.4s ease;
+}
+.school-card:hover {
+transform: translateY(-15px);
+box-shadow: var(--shadow-hover);
+border-color: rgba(94, 53, 177, 0.4);
+}
+.school-card:hover::before {
+opacity: 1;
+}
+.school-header {
+padding: 2.8rem;
+background: var(--gradient-secondary);
+color: white;
+position: relative;
+overflow: hidden;
+display: flex;
+flex-direction: column;
+height: 45%;
+}
+.school-card.smp .school-header { background: linear-gradient(135deg, #3949ab 0%, #1e88e5 100%); }
+.school-card.smk .school-header { background: linear-gradient(135deg, #4527a0 0%, #283593 100%); }
+.school-header::after {
+content: '';
+position: absolute;
+top: -40%;
+right: -15%;
+width: 110%;
+height: 180%;
+background: radial-gradient(circle, rgba(255,255,255,0.12) 0%, rgba(255,255,255,0) 75%);
+transform: rotate(28deg);
+}
+.school-level {
+display: inline-block;
+background: rgba(255, 255, 255, 0.22);
+backdrop-filter: blur(6px);
+padding: 6px 22px;
+border-radius: 50px;
+font-size: 1.15rem;
+margin-bottom: 18px;
+font-weight: 600;
+letter-spacing: 0.8px;
+font-family: 'Manrope', sans-serif;
+border: 1px solid rgba(255, 255, 255, 0.35);
+}
+.school-name {
+font-size: 2.4rem;
+font-weight: 800;
+margin: 12px 0;
+display: block;
+font-family: 'Manrope', sans-serif;
+letter-spacing: -0.8px;
+line-height: 1.2;
+}
+.school-years {
+font-size: 1.45rem;
+opacity: 0.95;
+margin-top: 10px;
+display: block;
+letter-spacing: 0.8px;
+font-weight: 300;
+}
+.school-icon {
+position: absolute;
+bottom: -45px;
+right: 25px;
+font-size: 11rem;
+opacity: 0.09;
+z-index: 0;
+transform: rotate(18deg);
+}
+.school-body {
+padding: 2.8rem;
+flex-grow: 1;
+display: flex;
+flex-direction: column;
+}
+.school-body h3 {
+font-size: 2.1rem;
+margin-bottom: 20px;
+color: var(--text-primary);
+font-family: 'Manrope', sans-serif;
+font-weight: 700;
+position: relative;
+padding-bottom: 12px;
+}
+.school-body h3::after {
+content: '';
+position: absolute;
+bottom: 0;
+left: 0;
+width: 50px;
+height: 3px;
+background: var(--primary);
+border-radius: 2px;
+}
+.school-body p {
+color: var(--text-secondary);
+margin-bottom: 2.2rem;
+font-weight: 300;
+font-size: 1.15rem;
+line-height: 1.8;
+flex-grow: 1;
+}
+.school-address {
+background: var(--bg-secondary);
+border-radius: 16px;
+padding: 2rem;
+margin-top: 15px;
+border-left: 4px solid var(--primary);
+font-weight: 300;
+font-size: 1.12rem;
+line-height: 1.8;
+color: var(--text-secondary);
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+position: relative;
+padding-left: 28px;
+}
+.school-address i {
+position: absolute;
+left: 12px;
+top: 16px;
+color: var(--primary);
+font-size: 1.1rem;
+}
+.view-details {
+display: inline-flex;
+align-items: center;
+color: var(--primary);
+font-weight: 700;
+margin-top: 15px;
+text-decoration: none;
+transition: var(--transition-fast);
+font-size: 1.15rem;
+font-family: 'Manrope', sans-serif;
+width: fit-content;
+position: relative;
+padding-bottom: 4px;
+}
+.view-details::after {
+content: '';
+position: absolute;
+bottom: 0;
+left: 0;
+width: 0;
+height: 2px;
+background: var(--primary);
+transition: width 0.3s ease;
+}
+.view-details:hover::after {
+width: 100%;
+}
+.view-details i {
+margin-left: 8px;
+font-size: 1.05rem;
+transition: transform 0.3s ease;
+}
+.view-details:hover i {
+transform: translateX(8px);
+}
+.school-footer {
+padding: 2.2rem;
+background: var(--bg-secondary);
+display: flex;
+justify-content: space-between;
+align-items: center;
+border-top: 1px solid var(--border-color);
+margin-top: auto;
+}
+.achievements {
+display: flex;
+gap: 12px;
+flex-wrap: wrap;
+}
+.achievement-badge {
+background: rgba(94, 53, 177, 0.12);
+color: var(--primary-dark);
+font-size: 0.92rem;
+padding: 6px 18px;
+border-radius: 50px;
+font-weight: 600;
+letter-spacing: 0.7px;
+backdrop-filter: blur(4px);
+border: 1px solid rgba(94, 53, 177, 0.2);
+transition: var(--transition-fast);
+}
+.achievement-badge:hover {
+background: var(--primary);
+color: white;
+transform: translateY(-2px);
+}
+.school-card.smp .achievement-badge {
+background: rgba(57, 73, 171, 0.12);
+color: #283593;
+border-color: rgba(57, 73, 171, 0.25);
+}
+.school-card.smp .achievement-badge:hover { background: #3949ab; color: white; }
+.school-card.smk .achievement-badge {
+background: rgba(69, 39, 160, 0.12);
+color: #283593;
+border-color: rgba(69, 39, 160, 0.25);
+}
+.school-card.smk .achievement-badge:hover { background: #4527a0; color: white; }
+/* Modal for school details */
+.modal {
+display: none;
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: rgba(7, 5, 20, 0.92);
+z-index: 5000;
+justify-content: center;
+align-items: center;
+opacity: 0;
+transition: opacity 0.45s cubic-bezier(0.165, 0.84, 0.44, 1), visibility 0.45s;
+padding: 2.5rem;
+backdrop-filter: blur(8px);
+-webkit-backdrop-filter: blur(8px);
+}
+.modal.active {
+display: flex;
+opacity: 1;
+visibility: visible;
+}
+.modal-content {
+background: var(--modal-bg);
+border-radius: var(--border-radius);
+width: 100%;
+max-width: 950px;
+max-height: 94vh;
+overflow-y: auto;
+box-shadow: 0 35px 80px rgba(0, 0, 0, 0.35);
+transform: translateY(40px) scale(0.97);
+transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1.15), opacity 0.4s ease;
+position: relative;
+border: 1px solid var(--border-color);
+opacity: 0;
+position: relative;
+}
+.modal.active .modal-content {
+transform: translateY(0) scale(1);
+opacity: 1;
+}
+.modal-content::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 6px;
+background: var(--gradient-primary);
+border-radius: var(--border-radius) var(--border-radius) 0 0;
+z-index: 2;
+}
+.modal-header {
+padding: 3rem;
+background: var(--gradient-secondary);
+color: white;
+position: relative;
+border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+text-align: center;
+}
+.modal-header.smp { background: linear-gradient(135deg, #3949ab 0%, #1e88e5 100%); }
+.modal-header.smk { background: linear-gradient(135deg, #4527a0 0%, #283593 100%); }
+.close-modal {
+position: absolute;
+top: 28px;
+right: 35px;
+background: rgba(255, 255, 255, 0.18);
+border: none;
+color: white;
+font-size: 2rem;
+width: 56px;
+height: 56px;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+transition: var(--transition-fast);
+cursor: pointer;
+z-index: 10;
+backdrop-filter: blur(8px);
+font-weight: 300;
+}
+.close-modal:hover {
+background: rgba(255, 255, 255, 0.3);
+transform: rotate(90deg) scale(1.15);
+color: white;
+}
+.modal-school-name {
+font-size: 2.9rem;
+margin-bottom: 12px;
+display: block;
+font-family: 'Manrope', sans-serif;
+font-weight: 800;
+letter-spacing: -1px;
+line-height: 1.2;
+}
+.modal-school-years {
+font-size: 1.65rem;
+opacity: 0.95;
+margin-bottom: 5px;
+display: block;
+font-weight: 300;
+letter-spacing: 1px;
+font-family: 'Manrope', sans-serif;
+}
+.modal-body {
+padding: 3.5rem;
+}
+.modal-section {
+margin-bottom: 3.2rem;
+position: relative;
+padding-bottom: 2.5rem;
+}
+.modal-section:last-child {
+margin-bottom: 0;
+padding-bottom: 0;
+border-bottom: none;
+}
+.modal-section::after {
+content: '';
+position: absolute;
+bottom: 0;
+left: 0;
+width: 100%;
+height: 1px;
+background: var(--border-color);
+}
+.modal-section:last-child::after {
+display: none;
+}
+.modal-section-title {
+font-size: 2.2rem;
+margin-bottom: 24px;
+color: var(--text-primary);
+display: flex;
+align-items: center;
+gap: 16px;
+font-family: 'Manrope', sans-serif;
+font-weight: 800;
+position: relative;
+padding-bottom: 14px;
+}
+.modal-section-title::after {
+content: '';
+position: absolute;
+bottom: 0;
+left: 0;
+width: 60px;
+height: 3px;
+background: var(--primary);
+border-radius: 2px;
+}
+.modal-section-title i {
+color: var(--primary);
+font-size: 1.9rem;
+background: rgba(94, 53, 177, 0.12);
+width: 52px;
+height: 52px;
+border-radius: 16px;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.modal-address {
+background: var(--bg-secondary);
+border-radius: 20px;
+padding: 2.5rem;
+border-left: 5px solid var(--primary);
+line-height: 1.9;
+font-weight: 300;
+color: var(--text-secondary);
+font-size: 1.25rem;
+margin-top: 18px;
+box-shadow: var(--shadow-card);
+position: relative;
+font-style: italic;
+}
+.modal-address i {
+position: absolute;
+left: -15px;
+top: 18px;
+color: var(--primary);
+font-size: 1.4rem;
+background: white;
+width: 36px;
+height: 36px;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.achievements-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+gap: 28px;
+margin-top: 28px;
+}
+.achievement-item {
+background: var(--bg-secondary);
+padding: 28px 24px;
+border-radius: 20px;
+text-align: center;
+border: 1px solid var(--border-color);
+transition: var(--transition-fast);
+box-shadow: var(--shadow-card);
+position: relative;
+overflow: hidden;
+}
+.achievement-item::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 4px;
+background: var(--gradient-primary);
+transform: scaleX(0);
+transform-origin: right;
+transition: transform 0.5s ease;
+z-index: 1;
+}
+.achievement-item:hover {
+border-color: var(--primary);
+transform: translateY(-5px);
+box-shadow: var(--shadow-hover);
+}
+.achievement-item:hover::before {
+transform: scaleX(1);
+transform-origin: left;
+}
+.achievement-item i {
+font-size: 2.6rem;
+background: var(--gradient-primary);
+-webkit-background-clip: text;
+background-clip: text;
+color: transparent;
+margin-bottom: 18px;
+display: block;
+position: relative;
+z-index: 2;
+}
+.achievement-item h4 {
+font-size: 1.45rem;
+margin-bottom: 12px;
+font-weight: 800;
+color: var(--text-primary);
+font-family: 'Manrope', sans-serif;
+line-height: 1.3;
+}
+.achievement-item p {
+font-size: 1.08rem;
+color: var(--text-muted);
+margin: 0;
+font-weight: 300;
+line-height: 1.7;
+}
+/* Hobbies Section */
+#hobbies {
+background: linear-gradient(135deg, rgba(94, 53, 177, 0.03) 0%, rgba(41, 98, 255, 0.03) 100%);
+position: relative;
+overflow: hidden;
+}
+#hobbies::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background:
+radial-gradient(circle at 20% 30%, rgba(94, 53, 177, 0.04) 0%, transparent 25%),
+radial-gradient(circle at 80% 70%, rgba(41, 98, 255, 0.04) 0%, transparent 30%);
+z-index: 0;
+pointer-events: none;
+}
+.hobbies-container {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+gap: 3.8rem;
+margin-top: 5rem;
+position: relative;
+z-index: 2;
+}
+.hobby-card {
+background: var(--card-bg);
+border-radius: var(--border-radius);
+overflow: hidden;
+box-shadow: var(--shadow-card);
+transition: var(--transition);
+text-align: center;
+padding: 3.8rem 2.8rem 3.2rem;
+position: relative;
+border: 1px solid var(--border-color);
+height: 100%;
+}
+.hobby-card::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: linear-gradient(145deg, rgba(94, 53, 177, 0.04), rgba(41, 98, 255, 0.04));
+z-index: -1;
+opacity: 0;
+transition: opacity 0.4s ease;
+}
+.hobby-card:hover::before {
+opacity: 1;
+}
+.hobby-card::after {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 6px;
+background: var(--gradient-primary);
+z-index: 1;
+transform: scaleX(0);
+transform-origin: right;
+transition: transform 0.6s ease;
+}
+.hobby-card:hover::after {
+transform: scaleX(1);
+transform-origin: left;
+}
+.hobby-card.hobby-2::after { background: linear-gradient(135deg, #3949ab 0%, #1e88e5 100%); }
+.hobby-card.hobby-3::after { background: linear-gradient(135deg, #283593 0%, #1565c0 100%); }
+.hobby-card.hobby-4::after { background: linear-gradient(135deg, #0288d1 0%, #0277bd 100%); }
+.hobby-card.hobby-5::after { background: linear-gradient(135deg, #8e24aa 0%, #6a1b9a 100%); }
+.hobby-card.hobby-6::after { background: linear-gradient(135deg, #d81b60 0%, #ad1457 100%); }
+.hobby-card:hover {
+transform: translateY(-15px);
+box-shadow: var(--shadow-hover);
+border-color: rgba(94, 53, 177, 0.45);
+}
+.hobby-icon {
+width: 130px;
+height: 130px;
+background: rgba(94, 53, 177, 0.09);
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+margin: 0 auto 2.8rem;
+font-size: 3.2rem;
+color: var(--primary);
+transition: var(--transition);
+border: 4px solid rgba(94, 53, 177, 0.28);
+position: relative;
+z-index: 2;
+box-shadow: 0 8px 25px rgba(94, 53, 177, 0.15);
+}
+.hobby-card.hobby-2 .hobby-icon {
+background: rgba(57, 73, 171, 0.09);
+border-color: rgba(57, 73, 171, 0.35);
+color: #3949ab;
+box-shadow: 0 8px 25px rgba(57, 73, 171, 0.15);
+}
+.hobby-card.hobby-3 .hobby-icon {
+background: rgba(40, 53, 147, 0.09);
+border-color: rgba(40, 53, 147, 0.35);
+color: #283593;
+box-shadow: 0 8px 25px rgba(40, 53, 147, 0.15);
+}
+.hobby-card.hobby-4 .hobby-icon {
+background: rgba(2, 136, 209, 0.09);
+border-color: rgba(2, 136, 209, 0.35);
+color: #0288d1;
+box-shadow: 0 8px 25px rgba(2, 136, 209, 0.15);
+}
+.hobby-card.hobby-5 .hobby-icon {
+background: rgba(142, 36, 170, 0.09);
+border-color: rgba(142, 36, 170, 0.35);
+color: #8e24aa;
+box-shadow: 0 8px 25px rgba(142, 36, 170, 0.15);
+}
+.hobby-card.hobby-6 .hobby-icon {
+background: rgba(216, 27, 96, 0.09);
+border-color: rgba(216, 27, 96, 0.35);
+color: #d81b60;
+box-shadow: 0 8px 25px rgba(216, 27, 96, 0.15);
+}
+.hobby-card:hover .hobby-icon {
+background: var(--gradient-primary);
+color: white;
+transform: scale(1.2) rotate(10deg);
+border-color: transparent;
+box-shadow: 0 15px 40px rgba(94, 53, 177, 0.35);
+}
+.hobby-card.hobby-2:hover .hobby-icon { background: linear-gradient(135deg, #3949ab 0%, #1e88e5 100%); box-shadow: 0 15px 40px rgba(57, 73, 171, 0.35); }
+.hobby-card.hobby-3:hover .hobby-icon { background: linear-gradient(135deg, #283593 0%, #1565c0 100%); box-shadow: 0 15px 40px rgba(40, 53, 147, 0.35); }
+.hobby-card.hobby-4:hover .hobby-icon { background: linear-gradient(135deg, #0288d1 0%, #0277bd 100%); box-shadow: 0 15px 40px rgba(2, 136, 209, 0.35); }
+.hobby-card.hobby-5:hover .hobby-icon { background: linear-gradient(135deg, #8e24aa 0%, #6a1b9a 100%); box-shadow: 0 15px 40px rgba(142, 36, 170, 0.35); }
+.hobby-card.hobby-6:hover .hobby-icon { background: linear-gradient(135deg, #d81b60 0%, #ad1457 100%); box-shadow: 0 15px 40px rgba(216, 27, 96, 0.35); }
+.hobby-card h3 {
+font-size: 2.7rem;
+margin-bottom: 1.8rem;
+color: var(--text-primary);
+font-family: 'Manrope', sans-serif;
+font-weight: 800;
+letter-spacing: -0.8px;
+}
+.hobby-card p {
+color: var(--text-muted);
+padding: 0 25px;
+font-weight: 300;
+font-size: 1.22rem;
+line-height: 1.8;
+position: relative;
+}
+.hobby-card p::before,
+.hobby-card p::after {
+content: '"';
+position: absolute;
+font-family: 'Cormorant Garamond', serif;
+font-size: 2.4rem;
+color: var(--primary-light);
+opacity: 0.25;
+top: -15px;
+line-height: 1;
+}
+.hobby-card p::before {
+left: -20px;
+}
+.hobby-card p::after {
+content: '"';
+right: -20px;
+bottom: -35px;
+top: auto;
+}
+/* Contact Section */
+#contact {
+background: var(--bg-secondary);
+border-radius: 36px;
+margin: 6rem 2.5rem;
+box-shadow: 0 30px 70px -15px rgba(0, 0, 0, 0.12);
+position: relative;
+overflow: hidden;
+border: 1px solid var(--border-color);
+}
+.dark-mode #contact {
+background: var(--bg-secondary);
+box-shadow: 0 30px 70px -15px rgba(0, 0, 0, 0.3);
+border-color: var(--border-color);
+}
+#contact::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 8px;
+background: var(--gradient-primary);
+z-index: 1;
+}
+.contact-container {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 6rem;
+margin-top: 4rem;
+padding: 0 4rem 5rem;
+}
+.contact-info {
+display: flex;
+flex-direction: column;
+gap: 3.5rem;
+}
+.contact-item {
+display: flex;
+gap: 2.8rem;
+transition: var(--transition);
+padding: 1.5rem 0;
+border-bottom: 1px dashed var(--border-color);
+}
+.contact-item:last-child {
+border-bottom: none;
+padding-bottom: 0;
+}
+.contact-item:hover {
+transform: translateX(8px);
+}
+.contact-icon {
+min-width: 85px;
+height: 85px;
+background: rgba(94, 53, 177, 0.09);
+border-radius: 24px;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 2.1rem;
+color: var(--primary);
+flex-shrink: 0;
+border: 3px solid rgba(94, 53, 177, 0.25);
+transition: var(--transition-fast);
+box-shadow: 0 6px 18px rgba(94, 53, 177, 0.12);
+}
+.contact-item:hover .contact-icon {
+background: var(--gradient-primary);
+color: white;
+transform: scale(1.15) rotate(8deg);
+border-color: transparent;
+box-shadow: 0 10px 28px rgba(94, 53, 177, 0.3);
+}
+.contact-text h3 {
+font-size: 2.2rem;
+margin-bottom: 14px;
+color: var(--text-primary);
+font-family: 'Manrope', sans-serif;
+font-weight: 700;
+letter-spacing: -0.5px;
+}
+.contact-text p, .contact-text a {
+color: var(--text-muted);
+text-decoration: none;
+transition: var(--transition-fast);
+display: block;
+font-weight: 300;
+font-size: 1.25rem;
+line-height: 1.8;
+}
+.contact-text a {
+font-weight: 500;
+}
+.contact-text a:hover {
+color: var(--primary);
+padding-left: 8px;
+}
+.contact-form {
+background: var(--card-bg);
+padding: 4rem;
+border-radius: var(--border-radius);
+box-shadow: var(--shadow);
+border: 1px solid var(--border-color);
+}
+.form-group {
+margin-bottom: 2.5rem;
+position: relative;
+}
+.form-group label {
+display: block;
+margin-bottom: 14px;
+font-weight: 700;
+color: var(--text-primary);
+font-size: 1.25rem;
+font-family: 'Manrope', sans-serif;
+letter-spacing: -0.3px;
+position: relative;
+padding-left: 12px;
+}
+.form-group label::before {
+content: '';
+position: absolute;
+left: 0;
+top: 50%;
+transform: translateY(-50%);
+width: 6px;
+height: 6px;
+background: var(--primary);
+border-radius: 50%;
+}
+.form-control {
+width: 100%;
+padding: 18px 26px;
+border: 2px solid var(--border-color);
+border-radius: 18px;
+font-family: 'Inter', sans-serif;
+font-size: 1.15rem;
+transition: var(--transition-fast);
+background: var(--bg-secondary);
+color: var(--text-primary);
+position: relative;
+z-index: 2;
+}
+.form-control:focus {
+border-color: var(--primary);
+box-shadow: 0 0 0 4px rgba(94, 53, 177, 0.18);
+outline: none;
+background: var(--bg-secondary);
+}
+textarea.form-control {
+min-height: 220px;
+resize: vertical;
+padding: 22px 26px;
+line-height: 1.7;
+border-radius: 20px;
+}
+.form-success {
+background: rgba(0, 200, 83, 0.12);
+color: #007936;
+border: 1px solid rgba(0, 200, 83, 0.3);
+border-radius: 18px;
+padding: 22px 30px;
+margin-top: 25px;
+font-weight: 500;
+font-size: 1.18rem;
+text-align: center;
+transition: opacity 0.7s ease;
+}
+/* Footer */
+footer {
+background: var(--footer-bg);
+color: var(--footer-text);
+text-align: center;
+padding: 5.5rem 3rem 4rem;
+margin-top: 5rem;
+position: relative;
+overflow: hidden;
+border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+footer::before {
+content: '';
+position: absolute;
+width: 100%;
+height: 100%;
+top: 0;
+left: 0;
+background:
+radial-gradient(circle at 25% 25%, rgba(94, 53, 177, 0.18) 0%, transparent 40%),
+radial-gradient(circle at 75% 75%, rgba(41, 98, 255, 0.15) 0%, transparent 45%);
+z-index: 0;
+opacity: 0.7;
+}
+.footer-content {
+max-width: 900px;
+margin: 0 auto;
+position: relative;
+z-index: 1;
+}
+.footer-logo {
+font-family: 'Manrope', sans-serif;
+font-size: 2.9rem;
+font-weight: 800;
+margin-bottom: 25px;
+display: inline-flex;
+align-items: center;
+letter-spacing: -1px;
+}
+.footer-logo i {
+margin-right: 14px;
+color: #b39ddb;
+font-size: 2.6rem;
+background: linear-gradient(to right, #9575cd, #7e57c2);
+-webkit-background-clip: text;
+background-clip: text;
+color: transparent;
+}
+.footer-logo span {
+background: linear-gradient(to right, #e0e0ff, #bbdefb);
+-webkit-background-clip: text;
+background-clip: text;
+color: transparent;
+}
+.footer-tagline {
+font-size: 1.55rem;
+max-width: 700px;
+margin: 0 auto 3rem;
+font-weight: 300;
+line-height: 1.7;
+font-style: italic;
+color: rgba(255, 255, 255, 0.85);
+position: relative;
+padding: 0 25px;
+}
+.footer-tagline::before,
+.footer-tagline::after {
+content: '"';
+position: absolute;
+font-family: 'Cormorant Garamond', serif;
+font-size: 3rem;
+color: rgba(149, 117, 205, 0.4);
+top: -18px;
+opacity: 0.7;
+}
+.footer-tagline::before {
+left: 0;
+}
+.footer-tagline::after {
+content: '"';
+right: 0;
+bottom: -38px;
+top: auto;
+}
+.social-links {
+display: flex;
+justify-content: center;
+gap: 2.2rem;
+margin: 3.2rem 0;
+}
+.social-links a {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+width: 75px;
+height: 75px;
+border-radius: 24px;
+background: rgba(255, 255, 255, 0.09);
+color: white;
+font-size: 1.9rem;
+transition: var(--transition);
+text-decoration: none;
+border: 1px solid rgba(255, 255, 255, 0.18);
+backdrop-filter: blur(8px);
+position: relative;
+overflow: hidden;
+z-index: 1;
+box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+.social-links a::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+width: 0;
+height: 100%;
+background: var(--gradient-primary);
+z-index: -1;
+transition: var(--transition);
+}
+.social-links a:hover::before {
+width: 100%;
+}
+.social-links a:hover {
+transform: translateY(-8px) scale(1.12);
+box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+color: white;
+border-color: transparent;
+}
+.social-links a:nth-child(2)::before { background: linear-gradient(135deg, #e1306c 0%, #f77737 100%); } /* Instagram */
+.social-links a:nth-child(3)::before { background: linear-gradient(135deg, #25D366 0%, #128C7E 100%); } /* WhatsApp */
+.social-links a:nth-child(4)::before { background: linear-gradient(135deg, #69C9D0 0%, #FE2C55 100%); } /* TikTok */
+.copyright {
+margin-top: 3.5rem;
+color: rgba(255, 255, 255, 0.72);
+font-size: 1.25rem;
+padding-top: 2.5rem;
+border-top: 1px solid rgba(255, 255, 255, 0.15);
+font-weight: 300;
+line-height: 1.8;
+max-width: 700px;
+margin-left: auto;
+margin-right: auto;
+}
+.copyright p {
+margin-bottom: 8px;
+}
+.copyright p:last-child {
+margin-bottom: 0;
+font-style: italic;
+color: rgba(255, 255, 255, 0.65);
+font-size: 1.15rem;
+}
+/* Animations */
+@keyframes fadeIn {
+from {
+opacity: 0;
+transform: translateY(50px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+.animate {
+opacity: 0;
+transform: translateY(50px);
+transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.animate.visible {
+opacity: 1;
+transform: translateY(0);
+}
+/* Responsive Design */
+@media (max-width: 1300px) {
+.hero h1 {
+font-size: 5.6rem;
+}
+.section-title h2 {
+font-size: 4rem;
+}
+.about-container,
+.contact-container {
+grid-template-columns: 1fr;
+gap: 4.5rem;
+}
+.profile-img-container {
+height: 560px;
+margin-top: 2.5rem;
+}
+.hero-image {
+width: 52%;
+right: -6%;
+}
+.education-container {
+grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+}
+.contact-container {
+padding: 0 2.5rem 4rem;
+}
+}
+@media (max-width: 1024px) {
+.hamburger {
+display: flex;
+}
+.nav-links {
+position: fixed;
+top: 95px;
+right: -100%;
+width: 92%;
+max-width: 420px;
+height: calc(100vh - 95px);
+background: var(--card-bg);
+flex-direction: column;
+align-items: center;
+padding-top: 4rem;
+box-shadow: -10px 0 50px rgba(0, 0, 0, 0.22);
+transition: var(--transition);
+z-index: 2500;
+border-radius: 28px 0 0 28px;
+border: 1px solid var(--border-color);
+padding-left: 2.5rem;
+padding-right: 2.5rem;
+backdrop-filter: blur(15px);
+-webkit-backdrop-filter: blur(15px);
+}
+.dark-mode .nav-links {
+background: var(--bg-secondary);
+}
+.nav-links.active {
+right: 0;
+}
+.nav-links li {
+margin: 2.2rem 0;
+}
+.nav-links a {
+font-size: 2.1rem;
+color: var(--text-primary);
+font-weight: 800;
+letter-spacing: -1px;
+}
+.nav-actions {
+gap: 1.2rem;
+}
+.hero h1 {
+font-size: 5rem;
+}
+.hero p {
+font-size: 1.45rem;
+}
+.hero-buttons {
+flex-direction: column;
+align-items: center;
+}
+.btn {
+width: 100%;
+max-width: 400px;
+justify-content: center;
+padding: 1.4rem 2.2rem;
+min-width: auto;
+}
+section {
+padding: 6.5rem 2.2rem;
+}
+.section-title h2 {
+font-size: 3.7rem;
+}
+.info-grid {
+grid-template-columns: 1fr;
+}
+.hero-image {
+position: relative;
+transform: none;
+width: 100%;
+max-width: 750px;
+margin: 5.5rem auto 0;
+top: auto;
+right: auto;
+left: 50%;
+transform: translateX(-50%);
+}
+#about,
+#contact {
+margin: 4rem 1.5rem;
+border-radius: 28px;
+}
+.about-container,
+.contact-container {
+padding: 4.5rem 2rem;
+}
+.modal-content {
+max-width: 95%;
+}
+}
+@media (max-width: 768px) {
+:root {
+--border-radius: 22px;
+--border-radius-sm: 16px;
+}
+.hero h1 {
+font-size: 4.4rem;
+}
+.hero p {
+font-size: 1.35rem;
+}
+.section-title h2 {
+font-size: 3.3rem;
+}
+.about-text h3 {
+font-size: 3.2rem;
+}
+.profile-img-container {
+height: 480px;
+}
+.school-card {
+height: auto;
+min-height: 440px;
+}
+.school-body p {
+font-size: 1.1rem;
+}
+.contact-item {
+flex-direction: column;
+align-items: flex-start;
+gap: 1.8rem;
+}
+.contact-icon {
+width: 75px;
+height: 75px;
+font-size: 1.9rem;
+border-radius: 20px;
+}
+.contact-form {
+padding: 3.2rem 2.5rem;
+}
+.hobbies-container {
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+.hobby-card {
+padding: 3.2rem 2.2rem 2.8rem;
+}
+.hobby-icon {
+width: 115px;
+height: 115px;
+font-size: 2.8rem;
+}
+.hobby-card h3 {
+font-size: 2.3rem;
+}
+footer {
+padding: 4.5rem 2rem 3.5rem;
+}
+.social-links {
+gap: 1.8rem;
+}
+.social-links a {
+width: 68px;
+height: 68px;
+font-size: 1.75rem;
+border-radius: 22px;
+}
+}
+@media (max-width: 480px) {
+:root {
+--border-radius: 20px;
+--border-radius-sm: 14px;
+}
+header {
+padding: 1.4rem 0;
+}
+nav {
+padding: 0 1.8rem;
+}
+.logo {
+font-size: 2rem;
+}
+.logo-icon {
+font-size: 2.1rem;
+}
+.hamburger {
+width: 48px;
+height: 48px;
+font-size: 1.8rem;
+}
+.hero {
+padding-top: 7rem;
+padding-left: 1.8rem;
+padding-right: 1.8rem;
+}
+.hero h1 {
+font-size: 3.8rem;
+letter-spacing: -1.5px;
+}
+.hero p {
+font-size: 1.28rem;
+margin-bottom: 2.8rem;
+}
+.section-title h2 {
+font-size: 2.9rem;
+}
+.about-text h3 {
+font-size: 2.8rem;
+}
+.profile-img-container {
+height: 420px;
+}
+.info-card {
+padding: 2.3rem;
+}
+.info-card h4 {
+font-size: 1.6rem;
+}
+.education-container {
+grid-template-columns: 1fr;
+}
+.school-card {
+min-height: 450px;
+}
+.school-header {
+padding: 2.3rem;
+}
+.school-name {
+font-size: 2.1rem;
+}
+.school-body {
+padding: 2.3rem;
+}
+.school-body h3 {
+font-size: 1.9rem;
+}
+.school-footer {
+padding: 1.8rem 2.3rem;
+}
+.hobby-card {
+padding: 2.8rem 1.8rem 2.4rem;
+}
+.hobby-icon {
+width: 100px;
+height: 100px;
+font-size: 2.5rem;
+}
+.hobby-card h3 {
+font-size: 2.1rem;
+}
+.contact-container {
+gap: 4rem;
+padding: 0 1.8rem 4rem;
+}
+.contact-icon {
+width: 68px;
+height: 68px;
+font-size: 1.75rem;
+}
+.contact-text h3 {
+font-size: 1.95rem;
+}
+.contact-form {
+padding: 2.8rem 2rem;
+}
+.form-control {
+padding: 16px 22px;
+font-size: 1.1rem;
+border-radius: 16px;
+}
+textarea.form-control {
+min-height: 190px;
+padding: 20px 22px;
+border-radius: 18px;
+}
+.footer-logo {
+font-size: 2.5rem;
+}
+.footer-logo i {
+font-size: 2.3rem;
+margin-right: 12px;
+}
+.footer-tagline {
+font-size: 1.4rem;
+padding: 0 20px;
+}
+.social-links {
+gap: 1.5rem;
+}
+.social-links a {
+width: 62px;
+height: 62px;
+font-size: 1.6rem;
+border-radius: 20px;
+}
+.copyright {
+font-size: 1.15rem;
+padding-top: 2rem;
+}
+.copyright p:last-child {
+font-size: 1.08rem;
+}
+.modal-body {
+padding: 2.8rem;
+}
+.modal-school-name {
+font-size: 2.5rem;
+}
+.modal-school-years {
+font-size: 1.5rem;
+}
+}
+@media (max-width: 380px) {
+.hero h1 {
+font-size: 3.4rem;
+}
+.section-title h2 {
+font-size: 2.7rem;
+}
+.btn {
+padding: 1.1rem 1.9rem;
+font-size: 1.08rem;
+border-radius: 50px;
+}
+.profile-img-container {
+height: 380px;
+}
+.school-card {
+min-height: 430px;
+}
+.school-name {
+font-size: 1.95rem;
+}
+.hobby-card h3 {
+font-size: 1.95rem;
+}
+.footer-logo {
+font-size: 2.3rem;
+}
+}
+</style>
+</head>
+<body>
+<!-- Header & Navigation -->
+<header>
+<nav>
+<a href="#home" class="logo">
+<i class="fas fa-code logo-icon"></i>
+<span>NaufalNfff</span> Portfolio
+</a>
+<ul class="nav-links">
+<li><a href="#home" class="active">Beranda</a></li>
+<li><a href="#about">Profil Profesional</a></li>
+<li><a href="#education">Jejak Pendidikan</a></li>
+<li><a href="#hobbies">Dunia Kreatif</a></li>
+<li><a href="#contact">Kolaborasi</a></li>
+</ul>
+<div class="nav-actions">
+<button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+<i class="fas fa-moon"></i>
+</button>
+<button class="hamburger" id="hamburger" aria-label="Toggle menu">
+<i class="fas fa-bars"></i>
+</button>
+</div>
+</nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+<div class="hero-content animate">
+<h1>NaufalNfff</h1>
+<p class="animate">Developer muda berbakat di bidang Rekayasa Perangkat Lunak dengan passion dalam pengembangan aplikasi web, mobile, dan solusi teknologi inovatif. Menggabungkan logika pemrograman dengan kreativitas untuk menciptakan produk digital yang bermakna.</p>
+<div class="hero-buttons animate">
+<a href="#about" class="btn">Jelajahi Profil Saya <i class="fas fa-arrow-right"></i></a>
+<a href="#contact" class="btn btn-outline">Mari Berkolaborasi <i class="fas fa-paper-plane"></i></a>
+</div>
+</div>
+<div class="hero-image animate">
+<img src="c:\xampp\mysql\data\test\portofolio\naufal.jpeg" alt="NaufalNfff - Developer">
+</div>
+</section>
+
+<!-- About Section -->
+<section id="about">
+<div class="section-title">
+<h2>Profil Profesional</h2>
+<p class="section-subtitle">Menggali lebih dalam tentang perjalanan teknis, filosofi pengembangan, dan komitmen profesional saya dalam dunia rekayasa perangkat lunak</p>
+</div>
+<div class="about-container">
+<div class="about-text">
+<h3 class="animate">Membangun Dunia Digital melalui Kode</h3>
+<p class="animate">Saya adalah praktisi Rekayasa Perangkat Lunak yang berbasis di Kota Banjar, dengan hasrat mendalam terhadap pengembangan aplikasi, arsitektur sistem, dan solusi teknologi yang inovatif. Pendidikan formal di SMK jurusan RPL telah membekali saya dengan fondasi teknis yang kuat dalam berbagai bahasa pemrograman dan metodologi pengembangan perangkat lunak.</p>
+<p class="animate">Setiap proyek yang saya kerjakan adalah kesempatan untuk menyelesaikan masalah nyata melalui teknologi. Saya percaya bahwa perangkat lunak yang baik tidak hanya berfungsi dengan sempurna, tetapi juga memberikan pengalaman pengguna yang intuitif dan menyenangkan.</p>
+<div class="info-grid">
+<div class="info-card animate">
+<i class="fas fa-map-marked-alt"></i>
+<h4>Lokasi Profesional</h4>
+<p>Jl. Siliwangi Dusun Cikadu, Purwaharja, Kota Banjar, Jawa Barat</p>
+</div>
+<div class="info-card animate">
+<i class="fas fa-birthday-cake"></i>
+<h4>Perjalanan Hidup</h4>
+<p>Lahir di Kota Banjar, Jawa Barat</p>
+</div>
+<div class="info-card animate">
+<i class="fas fa-envelope"></i>
+<h4>Korespondensi Profesional</h4>
+<a href="mailto:naufalnurulfajar458@gmail.com">naufalnurulfajar458@gmail.com</a>
+</div>
+<div class="info-card animate">
+<i class="fas fa-mobile-alt"></i>
+<h4>Terhubung Langsung</h4>
+<a href="tel:+6287736292989">+62 877-3629-2989</a>
+</div>
+</div>
+</div>
+<div class="profile-img-container animate">
+<img src="c:\xampp\mysql\data\test\portofolio\naufal.jpeg" alt="Potret NaufalNfff">
+</div>
+</div>
+</section>
+
+<!-- Education Section -->
+<section id="education">
+<div class="section-title">
+<h2>Jejak Pendidikan</h2>
+<p class="section-subtitle">Perjalanan akademis yang membentuk fondasi teknis dan profesional saya dalam dunia rekayasa perangkat lunak</p>
+</div>
+<div class="education-container">
+<!-- SD Card -->
+<div class="school-card animate">
+<div class="school-header">
+<div class="school-level">Sekolah Dasar</div>
+<span class="school-name">MIS 2 Banjar</span>
+<span class="school-years">2014 - 2020</span>
+<i class="fas fa-school school-icon"></i>
+</div>
+<div class="school-body">
+<h3>Awal Petualangan Teknologi</h3>
+<p>Langkah pertama dalam dunia pendidikan formal, di mana saya mulai menemukan ketertarikan pada teknologi melalui pelajaran komputer dasar dan eksplorasi awal dengan perangkat digital.</p>
+<div class="school-address">
+<i class="fas fa-map-marker-alt"></i> Jl. Masjid Agung, Gg. Kancra No.184, RT.02/RW.05, Lingkungan Cibulan, Kelurahan Banjar, Kecamatan Banjar, Kota Banjar, Jawa Barat
+</div>
+<a href="#" class="view-details" data-school="sd">
+Jejak Kenangan <i class="fas fa-arrow-right"></i>
+</a>
+</div>
+<div class="school-footer">
+</div>
+</div>
+
+<!-- SMP Card -->
+<div class="school-card smp animate">
+<div class="school-header">
+<div class="school-level">Sekolah Menengah Pertama</div>
+<span class="school-name">SMP Negeri 2 Banjar</span>
+<span class="school-years">2020 - 2023</span>
+<i class="fas fa-school school-icon"></i>
+</div>
+<div class="school-body">
+<h3>Pengembangan Minat Pemrograman</h3>
+<p>Periode transformasi di mana minat pada pemrograman dan pengembangan perangkat lunak mulai berkembang pesat. Aktif di klub teknologi sekolah dan berkesempatan mengikuti kompetisi pemrograman tingkat kota, memperkuat tekad untuk menekuni bidang rekayasa perangkat lunak secara profesional.</p>
+<div class="school-address">
+<i class="fas fa-map-marker-alt"></i> Jalan BKR Nomor 16, Kelurahan Hegarsari, Kecamatan Pataruman, Kota Banjar, Jawa Barat 46322
+</div>
+<a href="#" class="view-details" data-school="smp">
+Kenangan Terukir <i class="fas fa-arrow-right"></i>
+</a>
+</div>
+<div class="school-footer">
+</div>
+</div>
+
+<!-- SMK Card -->
+<div class="school-card smk animate">
+<div class="school-header">
+<div class="school-level">Sekolah Menengah Kejuruan</div>
+<span class="school-name">SMK Negeri 1 Banjar</span>
+<span class="school-years">2023 - 2026</span>
+<i class="fas fa-school school-icon"></i>
+</div>
+<div class="school-body">
+<h3>Penguatan Kompetensi Profesional</h3>
+<p>Pendidikan kejuruan di bidang Rekayasa Perangkat Lunak (RPL) dengan fokus pada pengembangan aplikasi web dan mobile, basis data, jaringan komputer, dan keamanan siber. Memiliki pengalaman dalam membuat proyek-proyek aplikasi nyata yang digunakan oleh komunitas lokal.</p>
+<div class="school-address">
+<i class="fas fa-map-marker-alt"></i> Jl. KH. Mustofa Lingk. Parunglesang, RT.05/RW.10, Kelurahan Muktisari, Kecamatan Banjar, Kota Banjar, Jawa Barat
+</div>
+<a href="#" class="view-details" data-school="smk">
+Perjalanan Profesional <i class="fas fa-arrow-right"></i>
+</a>
+</div>
+<div class="school-footer">
+<div class="achievements">
+<span class="achievement-badge">Juara 1 Coding</span>
+<span class="achievement-badge">Project Leader</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Hobbies Section -->
+<section id="hobbies">
+<div class="section-title">
+<h2>Dunia Kreatif</h2>
+<p class="section-subtitle">Aktivitas yang memperkaya perspektif teknis saya dan menjadi sumber inspirasi tak terbatas dalam pengembangan perangkat lunak</p>
+</div>
+<div class="hobbies-container">
+<div class="hobby-card hobby-1 animate">
+<div class="hobby-icon">
+<i class="fas fa-laptop-code"></i>
+</div>
+<h3>Pengembangan Web</h3>
+<p>Membuat aplikasi web responsif menggunakan HTML, CSS, JavaScript, dan framework modern seperti React untuk menciptakan pengalaman pengguna yang optimal di berbagai perangkat.</p>
+</div>
+<div class="hobby-card hobby-2 animate">
+<div class="hobby-icon">
+<i class="fas fa-mobile-alt"></i>
+</div>
+<h3>Aplikasi Mobile</h3>
+<p>Mengembangkan aplikasi mobile native dan cross-platform menggunakan Flutter dan React Native untuk menjangkau pengguna di berbagai platform dengan performa optimal.</p>
+</div>
+<div class="hobby-card hobby-3 animate">
+<div class="hobby-icon">
+<i class="fas fa-database"></i>
+</div>
+<h3>Basis Data</h3>
+<p>Mendesain dan mengoptimalkan struktur basis data menggunakan MySQL, PostgreSQL, dan MongoDB untuk memastikan efisiensi penyimpanan dan kecepatan akses data.</p>
+</div>
+<div class="hobby-card hobby-4 animate">
+<div class="hobby-icon">
+<i class="fas fa-server"></i>
+</div>
+<h3>DevOps & Cloud</h3>
+<p>Bereksperimen dengan teknologi cloud seperti AWS dan Google Cloud Platform, serta praktik DevOps untuk deployment otomatis dan manajemen infrastruktur yang efisien.</p>
+</div>
+<div class="hobby-card hobby-5 animate">
+<div class="hobby-icon">
+<i class="fas fa-robot"></i>
+</div>
+<h3>Kecerdasan Buatan</h3>
+<p>Menjelajahi kemungkinan AI dan machine learning untuk menciptakan solusi cerdas yang dapat belajar dan beradaptasi dengan kebutuhan pengguna.</p>
+</div>
+<div class="hobby-card hobby-6 animate">
+<div class="hobby-icon">
+<i class="fas fa-gamepad"></i>
+</div>
+<h3>Pengembangan Game</h3>
+<p>Membuat game sederhana menggunakan Unity dan Godot Engine sebagai sarana eksplorasi kreativitas dan pemahaman konsep algoritma yang kompleks.</p>
+</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+<div class="section-title">
+<h2>Mari Berkreasi Bersama</h2>
+<p class="section-subtitle">Saya terbuka untuk kolaborasi teknis, proyek pengembangan perangkat lunak, atau sekadar berbagi ide inovatif. Mari wujudkan solusi digital yang bermakna.</p>
+</div>
+<div class="contact-container">
+<div class="contact-info">
+<div class="contact-item animate">
+<div class="contact-icon">
+<i class="fas fa-code"></i>
+</div>
+<div class="contact-text">
+<h3>Ruang Pengembangan</h3>
+<p>Jl. Siliwangi Dusun Cikadu<br>Kecamatan Purwaharja, Kota Banjar, Jawa Barat</p>
+</div>
+</div>
+<div class="contact-item animate">
+<div class="contact-icon">
+<i class="fas fa-envelope"></i>
+</div>
+<div class="contact-text">
+<h3>Surat Digital</h3>
+<a href="mailto:naufalnurulfajar458@gmail.com">naufalnurulfajar458@gmail.com</a>
+</div>
+</div>
+<div class="contact-item animate">
+<div class="contact-icon">
+<i class="fab fa-whatsapp"></i>
+</div>
+<div class="contact-text">
+<h3>WhatsApp</h3>
+<a href="https://wa.me/6287736292989" target="_blank">+62 877-3629-2989</a>
+<p>Respons dalam 24 jam kerja</p>
+</div>
+</div>
+<div class="contact-item animate">
+<div class="contact-icon">
+<i class="fas fa-business-time"></i>
+</div>
+<div class="contact-text">
+<h3>Waktu Pengembangan</h3>
+<p>Senin - Jumat: 09.00 - 18.00 WIB</p>
+<p>Sabtu: 10.00 - 15.00 WIB (by appointment)</p>
+<p>Minggu: Refleksi & Inspirasi</p>
+</div>
+</div>
+</div>
+<div class="contact-form animate">
+<form id="messageForm">
+<div class="form-group">
+<label for="name">Nama Anda</label>
+<input type="text" id="name" class="form-control" required placeholder="Bagaimana saya memanggil Anda?">
+</div>
+<div class="form-group">
+<label for="email">Alamat Email</label>
+<input type="email" id="email" class="form-control" required placeholder="Email untuk respons saya">
+</div>
+<div class="form-group">
+<label for="subject">Subjek Pesan</label>
+<input type="text" id="subject" class="form-control" required placeholder="Apa yang ingin kita diskusikan?">
+</div>
+<div class="form-group">
+<label for="message">Pesan Anda</label>
+<textarea id="message" class="form-control" required placeholder="Ceritakan ide atau pertanyaan Anda di sini..."></textarea>
+</div>
+<button type="submit" class="btn" style="width: 100%; padding: 16px; font-size: 1.2rem; margin-top: 10px;">
+<i class="fas fa-paper-plane"></i> Kirim Pesan Kreatif
+</button>
+</form>
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer>
+<div class="footer-content">
+<div class="footer-logo">
+<i class="fas fa-code"></i>
+<span>NaufalNfff</span> Portfolio
+</div>
+<p class="footer-tagline">Menciptakan solusi digital yang elegan dan efisien, satu baris kode pada satu waktu</p>
+<div class="social-links">
+<a href="https://instagram.com/naufalnfff" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+<a href="https://wa.me/6287736292989" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<a href="https://tiktok.com/@naufalnfff" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+</div>
+<div class="copyright">
+<p>&copy; 2026 NaufalNfff. Seluruh karya dilindungi hak cipta.</p>
+<p>Dikembangkan dengan penuh dedikasi di Kota Banjar, Jawa Barat</p>
+</div>
+</div>
+</footer>
+
+<!-- School Detail Modals -->
+<div class="modal" id="sdModal">
+<div class="modal-content">
+<div class="modal-header">
+<button class="close-modal" aria-label="Close modal">&times;</button>
+<span class="modal-school-name">MIS 2 Banjar</span>
+<span class="modal-school-years">2014 - 2020</span>
+</div>
+<div class="modal-body">
+<div class="modal-section">
+<h3 class="modal-section-title"><i class="fas fa-map-marker-alt"></i> Jejak Lokasi</h3>
+<div class="modal-address">
+Jl. Masjid Agung, Gg. Kancra No.184, RT.02/RW.05, Lingkungan Cibulan, Kelurahan Banjar, Kecamatan Banjar, Kota Banjar, Jawa Barat
+</div>
+</div>
+<div class="modal-section">
+<h3 class="modal-section-title"><i class="fas fa-book-open"></i> Fondasi Pembelajaran</h3>
+<p>Sekolah ini memberikan fondasi pendidikan yang kuat dengan penekanan pada pengembangan karakter dan literasi digital sejak dini. Kurikulum nasional diperkaya dengan muatan lokal budaya Sunda, termasuk bahasa dan nilai-nilai tradisional. Fasilitas laboratorium komputer dengan 20 unit komputer menjadi tempat pertama saya mengeksplorasi dunia teknologi digital.</p>
+</div>
+<div class="modal-section">
+<h3 class="modal-section-title"><i class="fas fa-chalkboard-teacher"></i> Sang Penginspirasi</h3>
+<p>Pak Ahmad Fauzi, S.Kom. — guru TIK yang melihat potensi teknis dalam eksplorasi sederhana saya. Beliau tidak hanya mengajarkan dasar-dasar komputer, tetapi juga menanamkan rasa ingin tahu tentang bagaimana teknologi bekerja di balik layar. Dukungannya menjadi katalis yang mengubah ketertarikan menjadi passion yang serius.</p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="modal" id="smpModal">
+<div class="modal-content">
+<div class="modal-header smp">
+<button class="close-modal" aria-label="Close modal">&times;</button>
+<span class="modal-school-name">SMP Negeri 2 Banjar</span>
+<span class="modal-school-years">2020 - 2023</span>
+</div>
+<div class="modal-body">
+<div class="modal-section">
+<h3 class="modal-section-title"><i class="fas fa-map-marker-alt"></i> Jejak Lokasi</h3>
+<div class="modal-address">
+Jalan BKR Nomor 16, Kelurahan Hegarsari, Kecamatan Pataruman, Kota Banjar, Provinsi Jawa Barat 46322.
+</div>
+</div>
+<div class="modal-section">
+<h3 class="modal-section-title"><i class="fas fa-laptop-code"></i> Dunia Pemrograman Pertama</h3>
+<p>Di sinilah saya pertama kali menyentuh bahasa pemrograman Python dan JavaScript melalui ekstrakurikuler klub teknologi sekolah. Laboratorium komputer dengan 35 unit komputer menjadi tempat saya menghabiskan waktu luang untuk belajar sintaks dasar, struktur data, dan algoritma sederhana melalui tutorial online—langkah awal menuju penguasaan keterampilan pengembangan perangkat lunak.</p>
+</div>
+<div class="modal-section">
+<h3 class="modal-section-title"><i class="fas fa-lightbulb"></i> Momen Transformasi</h3>
+<p>Menjadi bagian tim yang memenangkan lomba pemrograman tingkat kota pada 2022 mengajarkan saya tentang kekuatan kolaborasi teknis. Di bawah bimbingan Pak Dedi (guru TIK), kami belajar bahwa solusi perangkat lunak yang baik tidak hanya berfungsi dengan benar, tetapi juga mudah dipahami dan dipelihara. Pengalaman ini menjadi titik balik yang memperkuat keputusan saya untuk melanjutkan pendidikan di jurusan Rekayasa Perangkat Lunak.</p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="modal" id="smkModal">
+<div class="modal-content">
+<div class="modal-header smk">
+<button class="close-modal" aria-label="Close modal">&times;</button>
+<span class="modal-school-name">SMK Negeri 1 Banjar</span>
+<span class="modal-school-years">2023 - 2026</span>
+</div>
+<div class="modal-body">
+<div class="modal-section">
+<h3 class="modal-section-title"><i class="fas fa-map-marker-alt"></i> Jejak Lokasi</h3>
+<div class="modal-address">
+Jl. KH. Mustofa Lingk. Parunglesang, RT.05/RW.10, Kelurahan Muktisari, Kecamatan Banjar, Kota Banjar, Jawa Barat
+</div>
+</div>
+<div class="modal-section">
+<h3 class="modal-section-title"><i class="fas fa-pencil-ruler"></i> Kompetensi Keahlian</h3>
+<p>Kurikulum RPL di SMKN 1 Banjar memberikan penguasaan mendalam pada empat pilar utama: (1) Pengembangan Aplikasi Web dan Mobile, (2) Basis Data dan SQL, (3) Jaringan Komputer dan Keamanan Siber, serta (4) Metodologi Pengembangan Perangkat Lunak Agile. Setiap kompetensi dilatih melalui proyek nyata dengan klien sekolah dan mitra industri, menyiapkan siswa untuk transisi mulus ke dunia profesional.</p>
+</div>
+</div>
+</div>
+</div>
+
+<script>
+// DOM Elements
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.querySelector('.nav-links');
+const themeToggle = document.getElementById('themeToggle');
+const closeButtons = document.querySelectorAll('.close-modal');
+const viewDetailsButtons = document.querySelectorAll('.view-details');
+const modals = document.querySelectorAll('.modal');
+const messageForm = document.getElementById('messageForm');
+const sections = document.querySelectorAll('section');
+const navItems = document.querySelectorAll('.nav-links a');
+
+// Mobile Menu Toggle
+hamburger.addEventListener('click', () => {
+navLinks.classList.toggle('active');
+hamburger.innerHTML = navLinks.classList.contains('active')
+? '<i class="fas fa-times"></i>'
+: '<i class="fas fa-bars"></i>';
+hamburger.setAttribute('aria-expanded', navLinks.classList.contains('active'));
+});
+
+// Close mobile menu when clicking a link
+document.querySelectorAll('.nav-links a').forEach(link => {
+link.addEventListener('click', () => {
+navLinks.classList.remove('active');
+hamburger.innerHTML = '<i class="fas fa-bars"></i>';
+hamburger.setAttribute('aria-expanded', 'false');
+});
+});
+
+// Theme Toggle Functionality
+const prefersDarkScheme = window.matchMedia('(prefers-color-scheme: dark)');
+const currentTheme = localStorage.getItem('theme');
+
+if (currentTheme === 'dark' || (!currentTheme && prefersDarkScheme.matches)) {
+document.body.classList.add('dark-mode');
+themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+themeToggle.setAttribute('aria-label', 'Switch to light mode');
+} else {
+themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+themeToggle.setAttribute('aria-label', 'Switch to dark mode');
+}
+
+themeToggle.addEventListener('click', () => {
+document.body.classList.toggle('dark-mode');
+if (document.body.classList.contains('dark-mode')) {
+themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+themeToggle.setAttribute('aria-label', 'Switch to light mode');
+localStorage.setItem('theme', 'dark');
+} else {
+themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+themeToggle.setAttribute('aria-label', 'Switch to dark mode');
+localStorage.setItem('theme', 'light');
+}
+});
+
+// Header scroll effect
+window.addEventListener('scroll', () => {
+const header = document.querySelector('header');
+if (window.scrollY > 120) {
+header.classList.add('scrolled');
+} else {
+header.classList.remove('scrolled');
+}
+
+// Active navigation link on scroll
+let currentSection = '';
+
+sections.forEach(section => {
+const sectionTop = section.offsetTop - 150;
+if (pageYOffset >= sectionTop) {
+currentSection = section.getAttribute('id');
+}
+});
+
+navItems.forEach(item => {
+item.classList.remove('active');
+if (item.getAttribute('href').substring(1) === currentSection) {
+item.classList.add('active');
+}
+});
+});
+
+// Smooth scrolling for navigation links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+if (!anchor.classList.contains('view-details') && !anchor.classList.contains('close-modal')) {
+anchor.addEventListener('click', function(e) {
+e.preventDefault();
+const targetId = this.getAttribute('href');
+if(targetId === '#') return;
+const targetElement = document.querySelector(targetId);
+if(targetElement) {
+window.scrollTo({
+top: targetElement.offsetTop - 90,
+behavior: 'smooth'
+});
+}
+});
+}
+});
+
+// School details modal functionality
+viewDetailsButtons.forEach(button => {
+button.addEventListener('click', (e) => {
+e.preventDefault();
+const schoolType = button.getAttribute('data-school');
+const modal = document.getElementById(`${schoolType}Modal`);
+modal.classList.add('active');
+document.body.style.overflow = 'hidden';
+document.body.style.paddingRight = '15px'; // Prevent layout shift
+});
+});
+
+// Close modal functionality
+closeButtons.forEach(button => {
+button.addEventListener('click', () => {
+const modal = button.closest('.modal');
+modal.classList.remove('active');
+document.body.style.overflow = 'auto';
+document.body.style.paddingRight = '0';
+});
+});
+
+// Close modal when clicking outside
+modals.forEach(modal => {
+modal.addEventListener('click', (e) => {
+if (e.target === modal) {
+modal.classList.remove('active');
+document.body.style.overflow = 'auto';
+document.body.style.paddingRight = '0';
+}
+});
+});
+
+// Form submission handling
+if(messageForm) {
+messageForm.addEventListener('submit', (e) => {
+e.preventDefault();
+const name = document.getElementById('name').value;
+const email = document.getElementById('email').value;
+const subject = document.getElementById('subject').value;
+const message = document.getElementById('message').value;
+
+if(name.trim() === '' || email.trim() === '' || message.trim() === '') {
+alert('Mohon lengkapi semua field yang diperlukan!');
+return;
+}
+
+const successMessage = document.createElement('div');
+successMessage.className = 'form-success';
+successMessage.innerHTML = `<strong>Terkirim!</strong> Terima kasih ${name}, pesan Anda dengan subjek "${subject}" telah saya terima. Saya akan segera merespons melalui email ${email}.`;
+
+const existingMessage = document.querySelector('.form-success');
+if(existingMessage) existingMessage.remove();
+
+messageForm.appendChild(successMessage);
+messageForm.reset();
+
+setTimeout(() => {
+successMessage.style.opacity = '0';
+setTimeout(() => {
+successMessage.remove();
+}, 700);
+}, 6000);
+});
+}
+
+// Intersection Observer for animations
+const animateObserver = new IntersectionObserver((entries) => {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+entry.target.classList.add('visible');
+animateObserver.unobserve(entry.target);
+}
+});
+}, {
+threshold: 0.1,
+rootMargin: '0px 0px -50px 0px'
+});
+
+document.querySelectorAll('.animate').forEach(element => {
+animateObserver.observe(element);
+});
+
+// Initialize active link
+document.querySelector('.nav-links a[href="#home"]').classList.add('active');
+
+// Close modals with Escape key
+document.addEventListener('keydown', (e) => {
+if (e.key === 'Escape') {
+modals.forEach(modal => {
+modal.classList.remove('active');
+});
+document.body.style.overflow = 'auto';
+document.body.style.paddingRight = '0';
+}
+});
+
+// Set initial theme icon on load
+document.addEventListener('DOMContentLoaded', () => {
+if (document.body.classList.contains('dark-mode')) {
+themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+} else {
+themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+}
+});
+</script>
+</body>
+</html>
